@@ -1,0 +1,7 @@
+<Project>
+  <ItemGroup Condition="'$(MSBuildProjectName)' == 'Eden.Protocol.Tests'">
+    <Compile Remove="Agents/CareerExplorerTests.cs;Agents/CareerIndustryTests.cs" />
+    <Compile Include="$(EdenAuditHelpers)/*.cs" Link="Agents/%(Filename)%(Extension)" />
+    <Compile Include="$(MSBuildThisFileDirectory)CareerAuditTests*.cs" Link="Agents/%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>

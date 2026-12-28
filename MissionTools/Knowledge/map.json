@@ -1,0 +1,71 @@
+{
+  "commit": "bb04e5b",
+  "routes": {
+    "flow": [
+      "src/Eden.World/Agents/PilotMissionStore.cs",
+      "src/Eden.World/Agents/PilotMissionStore.Chains.cs",
+      "src/Eden.World/Agents/PilotMissionStore.Career.cs"
+    ],
+    "objectives": [
+      "src/Eden.Gameplay/Agents/MissionTracking.cs",
+      "src/Eden.Protocol/Agents/MissionTrackingWire.cs"
+    ],
+    "spawn": [
+      "src/Eden.World/Agents/PilotMissionStore.Reinforcements.cs",
+      "src/Eden.World/Agents/PilotMissionStore.Encounters.Resident.cs",
+      "src/Eden.World/Agents/career-missions-3662168.json"
+    ],
+    "behavior": [
+      "src/Eden.World/Agents/PilotMissionStore.Rescue.cs",
+      "src/Eden.World/Combat/Npcs/NpcEncounterStore.cs",
+      "src/Eden.World/Combat/Npcs/NpcProfileCatalog.cs"
+    ],
+    "activation": [
+      "src/Eden.World/Agents/PilotMissionStore.Soldier.cs",
+      "src/Eden.Protocol/Repair/RemoteRepairHandler.cs",
+      "src/Eden.World/Repair/PilotRemoteRepairStore.Career.cs"
+    ],
+    "rewards": [
+      "src/Eden.World/Agents/PilotMissionStore.Rewards.cs",
+      "src/Eden.Gameplay/Agents/PilotMissions.cs",
+      "src/Eden.Gameplay/Agents/MissionBonus.cs",
+      "src/Eden.Gameplay/Corporations/CorporationWallet.cs"
+    ],
+    "standings": [
+      "src/Eden.World/Agents/PilotMissionStore.Standings.cs",
+      "src/Eden.Gameplay/Agents/MissionStandingRules.cs"
+    ],
+    "tests": [
+      "tests/Eden.Protocol.Tests/Agents/CareerMissionTests.cs",
+      "../MissionTools/Audit/CareerAuditTests.Recorder.cs",
+      "../MissionTools/Audit/recorder_inputs.py",
+      "../MissionTools/Audit/recorder_audit.py"
+    ]
+  },
+  "hashes": {
+    "src/Eden.World/Agents/PilotMissionStore.cs": "9b3e396a289e1f86ca2269c0404ad99ad5c868974f9a17a72a6b1a5e923b7e46",
+    "src/Eden.World/Agents/PilotMissionStore.Chains.cs": "6d030d2cb3572566a9a75cb95250a6d45292e5faac5099ad136b887c753a1ceb",
+    "src/Eden.World/Agents/PilotMissionStore.Career.cs": "04697ce7741c10f5e9fe637402a4b59b913850a3f33ed6a3619a95537ff48f27",
+    "src/Eden.Gameplay/Agents/MissionTracking.cs": "e56ed5f34f97ed90a4536dd33399c814d47699569eea3be02947a591c30fa952",
+    "src/Eden.Protocol/Agents/MissionTrackingWire.cs": "42fcd79cd9e78b569561aba1a426d5f8f8401e64c76af5629b71ee22d766965c",
+    "src/Eden.World/Agents/PilotMissionStore.Reinforcements.cs": "a4ef9babafe92af99fbe12da7bc893390c9e239371f640ec51b33131bc6a6211",
+    "src/Eden.World/Agents/PilotMissionStore.Encounters.Resident.cs": "c845e4c6964dbf4db94f2ff3a3d7eae27d4addb780e9dec381bf2bca7479efe3",
+    "src/Eden.World/Agents/career-missions-3662168.json": "4b2e2c3779e132b0193e19aba327de43e607f5bfea0247f4283286883e17cdd5",
+    "src/Eden.World/Agents/PilotMissionStore.Rescue.cs": "a8675d3ad428bc3192f81b01ef18dfc6b535ebe5926f004c4591230d6daca68b",
+    "src/Eden.World/Combat/Npcs/NpcEncounterStore.cs": "cccb71aeba62265d3e666ae5eb2e2a2ff2b57485ab1b67aa2148b3de73082554",
+    "src/Eden.World/Combat/Npcs/NpcProfileCatalog.cs": "199f53bf0968c5171f11727beb488e71b7614ca673d4c525ee9194ac07215419",
+    "src/Eden.World/Agents/PilotMissionStore.Soldier.cs": "7e412865b73ff10b42a986f11bf047fd80bac0a38e1eb068becc33e60a138d6f",
+    "src/Eden.Protocol/Repair/RemoteRepairHandler.cs": "8ea73748eedd14843b546adeac6a40bc526422a0e4139a7ff7a9259ecacee383",
+    "src/Eden.World/Repair/PilotRemoteRepairStore.Career.cs": "0a0ee7aab934e4c5789e4b05d25437146cea47fb97a459b2d0700f113281be99",
+    "src/Eden.World/Agents/PilotMissionStore.Rewards.cs": "a412aee99cf54a90e35e1f9a23a7c3d7959c01601dbe97111444def0a9a604e3",
+    "src/Eden.Gameplay/Agents/PilotMissions.cs": "7ca37f71cb23a511a857ace5b7e47d51f3d94a4ccbdf006ca90cde16e2b3aeae",
+    "src/Eden.Gameplay/Agents/MissionBonus.cs": "f6bdd1c29e5301daa4cb574e60eced84368cbfd966038ec405fb65b2e882c5b2",
+    "src/Eden.Gameplay/Corporations/CorporationWallet.cs": "78603254881b74f539f92f96fc74a739afdc09de09c2ef0b12405d8ea500aa61",
+    "src/Eden.World/Agents/PilotMissionStore.Standings.cs": "44a6937bf20363110228f4bab77dfaaa081d6af54d9265541c2cbc149df1ab7f",
+    "src/Eden.Gameplay/Agents/MissionStandingRules.cs": "fe57ac90dae8f37a275f5ba49d6681398aff4160399cd762ddf73bac4a5b8815",
+    "tests/Eden.Protocol.Tests/Agents/CareerMissionTests.cs": "96039da8f4dd5ff1ab83d48558d3ba1d64c9f3352b113e3a78d8461965c4f912",
+    "../MissionTools/Audit/CareerAuditTests.Recorder.cs": "b27f548dac3ef9a986ab4465d969dafeabf931ecdd4f622842c27130446ce5f4",
+    "../MissionTools/Audit/recorder_inputs.py": "908895f0438f293e0385bea3f2fccdab4e84f3200fed8b91243944a6840c9670",
+    "../MissionTools/Audit/recorder_audit.py": "2cf9b10ccd158986ae562df4807df9d0464c4288c0b0976aa47bf7b543f1e123"
+  }
+}

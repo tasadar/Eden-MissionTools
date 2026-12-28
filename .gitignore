@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.vs/
+bin/
+obj/
+artifacts/
+*.log
+*.trx
+*.sqlite*
+*.local.json
+/MissionTools/Contributions.json
