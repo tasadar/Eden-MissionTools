@@ -21,6 +21,7 @@ Install ripgrep (`rg`) for text searches and the search tests. The code map desc
 |---|---|
 | [Peek](MissionTools/Peek.ps1) | Search source files, page through logs, inspect JSON and query SQLite in read-only mode. |
 | [Mission](MissionTools/Mission.ps1) | Build recording summaries, compare results, track a task, run a targeted test and inspect TRX reports. |
+| [Industry](MissionTools/Knowledge/Industry.md) | Compare mining, demand and production across snapshots and trace decisions in an isolated simulation. |
 | [Audit](MissionTools/Audit/) | Compare career mission events, dialogue, room transitions and tracker steps with virtual pilot traces. |
 | [Prepare-Mission](MissionTools/Prepare-Mission.ps1) | Preview a pilot, ship, agent and mission offer. [Venture.eft](MissionTools/examples/Venture.eft) is an example ship fit. |
 | [Test-MissionOffer](MissionTools/Test-MissionOffer.ps1) | Check the request and acceptance flow against a separate save snapshot. |
